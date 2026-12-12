@@ -22,7 +22,6 @@ class Solution:
             total += nums[right]
             left += 1
             right += 1
-        
-        avg_max = max(avg_max, total)
-        
+            avg_max = max(avg_max, total)
+                
         return avg_max / k
